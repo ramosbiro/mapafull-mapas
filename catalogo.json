@@ -1,6 +1,6 @@
 {
  "versao": 1,
- "gerado": "2026-11-18",
+ "gerado": "2026-12-01",
  "fonte": "Mapas: © colaboradores do OpenStreetMap (ODbL), tiles no padrão OpenMapTiles gerados com tilemaker.",
  "paises": [
   {
@@ -6356,6 +6356,486 @@
    ],
    "versao": "2026-11-15",
    "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-11-15/vu.pmtiles"
+  },
+  {
+   "id": "tt",
+   "nome": "Trinidad e Tobago",
+   "bandeira": "🇹🇹",
+   "continente": "america-central",
+   "tamanho": 9951691,
+   "sha256": "f8b9fb8ebbca87890f5383cba39c66c5b6d59eb8c8b4d024b2477114810e2091",
+   "bbox": [
+    -62.1,
+    9.95,
+    -60.4,
+    11.45
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/tt.pmtiles"
+  },
+  {
+   "id": "bb",
+   "nome": "Barbados",
+   "bandeira": "🇧🇧",
+   "continente": "america-central",
+   "tamanho": 4532936,
+   "sha256": "9dbce589dfab71cbfefc07bd2ada9e7a6bf0c1bc01ea259516afa03b204b7cfd",
+   "bbox": [
+    -59.75,
+    12.95,
+    -59.35,
+    13.4
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/bb.pmtiles"
+  },
+  {
+   "id": "gd",
+   "nome": "Granada",
+   "bandeira": "🇬🇩",
+   "continente": "america-central",
+   "tamanho": 2026537,
+   "sha256": "7ab78aa00edbfddc9faca2a3be511a3980211d86954f88aa3bbb075531946b08",
+   "bbox": [
+    -61.85,
+    11.95,
+    -61.35,
+    12.6
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/gd.pmtiles"
+  },
+  {
+   "id": "vc",
+   "nome": "São Vicente e Granadinas",
+   "bandeira": "🇻🇨",
+   "continente": "america-central",
+   "tamanho": 1815294,
+   "sha256": "835ed221787c31487fbce3cf5700e225b33d5758f04eb7c8e5329f50ceef143a",
+   "bbox": [
+    -61.5,
+    12.55,
+    -61.05,
+    13.4
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/vc.pmtiles"
+  },
+  {
+   "id": "lc",
+   "nome": "Santa Lúcia",
+   "bandeira": "🇱🇨",
+   "continente": "america-central",
+   "tamanho": 2717989,
+   "sha256": "3846d19c0c34643b142946bfb86ad898a3890bca484380f5895a7ef9d4550a23",
+   "bbox": [
+    -61.1,
+    13.65,
+    -60.85,
+    14.15
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/lc.pmtiles"
+  },
+  {
+   "id": "dm",
+   "nome": "Dominica",
+   "bandeira": "🇩🇲",
+   "continente": "america-central",
+   "tamanho": 1986839,
+   "sha256": "fef77b40d23bd8768da22f0c3361c2dce1e3e2a0551ca6df302bf8edcdd4c2df",
+   "bbox": [
+    -61.55,
+    15.15,
+    -61.2,
+    15.7
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/dm.pmtiles"
+  },
+  {
+   "id": "ag",
+   "nome": "Antígua e Barbuda",
+   "bandeira": "🇦🇬",
+   "continente": "america-central",
+   "tamanho": 3421248,
+   "sha256": "ecf96b8dbbac59ff99f7e8db5ecd0555427cc9b1eb5fbde583a898b8c4da1e31",
+   "bbox": [
+    -62.4,
+    16.95,
+    -61.6,
+    17.8
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/ag.pmtiles"
+  },
+  {
+   "id": "ms",
+   "nome": "Montserrat",
+   "bandeira": "🇲🇸",
+   "continente": "america-central",
+   "tamanho": 403901,
+   "sha256": "816b3ba2491e047e632181dd5316b450fb332de817a53452795d8c6df7a7a546",
+   "bbox": [
+    -62.3,
+    16.65,
+    -62.1,
+    16.85
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/ms.pmtiles"
+  },
+  {
+   "id": "kn",
+   "nome": "São Cristóvão e Névis",
+   "bandeira": "🇰🇳",
+   "continente": "america-central",
+   "tamanho": 1318215,
+   "sha256": "76556ec78b091f870c0355ed202e8a61445102b5d07c8dee618fb30b7b65e28e",
+   "bbox": [
+    -62.9,
+    17.05,
+    -62.5,
+    17.45
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/kn.pmtiles"
+  },
+  {
+   "id": "sx",
+   "nome": "São Martinho, São Bartolomeu, Saba e Santo Eustáquio",
+   "bandeira": "🇸🇽",
+   "continente": "america-central",
+   "tamanho": 2706992,
+   "sha256": "9aa2ca5272be7aef8078d104e6e2b6cac9bf90c9d7548e2d985dc1324f98ee78",
+   "bbox": [
+    -63.35,
+    17.4,
+    -62.75,
+    18.15
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/sx.pmtiles"
+  },
+  {
+   "id": "ai",
+   "nome": "Anguila",
+   "bandeira": "🇦🇮",
+   "continente": "america-central",
+   "tamanho": 795025,
+   "sha256": "0d9591a3cd358131c1aab3dbef5155765a16d31d0d1f0bfffc66e8db3055391b",
+   "bbox": [
+    -63.45,
+    18.1,
+    -62.9,
+    18.6
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/ai.pmtiles"
+  },
+  {
+   "id": "vg",
+   "nome": "Ilhas Virgens Britânicas",
+   "bandeira": "🇻🇬",
+   "continente": "america-central",
+   "tamanho": 1468893,
+   "sha256": "3adf6ca8b5cd3a78e2ac0177d0854c4f6bf14e06270712e3cc81fc87de57de02",
+   "bbox": [
+    -64.9,
+    18.3,
+    -64.25,
+    18.8
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/vg.pmtiles"
+  },
+  {
+   "id": "aw",
+   "nome": "Aruba",
+   "bandeira": "🇦🇼",
+   "continente": "america-central",
+   "tamanho": 2558193,
+   "sha256": "81bf8df83e3e47ab31d50c077d4a4a011f98a93483abc34d90a19247addee2bf",
+   "bbox": [
+    -70.1,
+    12.4,
+    -69.85,
+    12.65
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/aw.pmtiles"
+  },
+  {
+   "id": "cw",
+   "nome": "Curaçao",
+   "bandeira": "🇨🇼",
+   "continente": "america-central",
+   "tamanho": 3482009,
+   "sha256": "55935c2ca5c5de21be920ba7f771a73d235a74c210c28cb60736b7ccdb99dcd1",
+   "bbox": [
+    -69.2,
+    12,
+    -68.7,
+    12.45
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/cw.pmtiles"
+  },
+  {
+   "id": "bq",
+   "nome": "Bonaire",
+   "bandeira": "🇧🇶",
+   "continente": "america-central",
+   "tamanho": 1325712,
+   "sha256": "6053de3fa072e168050ebc4a16552033c282e5f67b5efae920d0eda15e0e7c40",
+   "bbox": [
+    -68.45,
+    11.95,
+    -68.15,
+    12.35
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/bq.pmtiles"
+  },
+  {
+   "id": "ky",
+   "nome": "Ilhas Cayman",
+   "bandeira": "🇰🇾",
+   "continente": "america-central",
+   "tamanho": 1217070,
+   "sha256": "74185c619819df1ddbf1dbb2af7190ac6a5032905f0b60aa3e0fe07415d9ce20",
+   "bbox": [
+    -81.45,
+    19.25,
+    -79.7,
+    19.8
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/ky.pmtiles"
+  },
+  {
+   "id": "tc",
+   "nome": "Turks e Caicos",
+   "bandeira": "🇹🇨",
+   "continente": "america-central",
+   "tamanho": 1164863,
+   "sha256": "d50c2b7a9836c50da2ea4c0e75d8e5689d7ac1057233e219b5ac8d55b0d0c204",
+   "bbox": [
+    -72.55,
+    21.15,
+    -71.05,
+    21.98
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/tc.pmtiles"
+  },
+  {
+   "id": "bm",
+   "nome": "Bermudas",
+   "bandeira": "🇧🇲",
+   "continente": "america-do-norte",
+   "tamanho": 1440769,
+   "sha256": "a0d9833f5cac03bdebfa17e2eea4c1f100419a6311547611a9b7394a1f83a553",
+   "bbox": [
+    -65.2005039,
+    32.0215839,
+    -64.394056,
+    32.623241
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/bm.pmtiles"
+  },
+  {
+   "id": "fk",
+   "nome": "Ilhas Malvinas",
+   "bandeira": "🇫🇰",
+   "continente": "america-do-sul",
+   "tamanho": 9373154,
+   "sha256": "e0ee818921e8c4fa300ad206527a9aa89daacef7c864ea7b93427f0f3344d33e",
+   "bbox": [
+    -62.201418,
+    -53.406045,
+    -56.444528,
+    -50.674047
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/fk.pmtiles"
+  },
+  {
+   "id": "gg",
+   "nome": "Guernsey e Jersey",
+   "bandeira": "🇬🇬",
+   "continente": "europa",
+   "tamanho": 3565765,
+   "sha256": "41549a07b78aadda6cbcaec3ab5cf21fa7f95c10bb05dbf3cb1e1f2295c626c1",
+   "bbox": [
+    -3.573306,
+    48.806865,
+    -1.708377,
+    50.069483
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/gg.pmtiles"
+  },
+  {
+   "id": "im",
+   "nome": "Ilha de Man",
+   "bandeira": "🇮🇲",
+   "continente": "europa",
+   "tamanho": 5103085,
+   "sha256": "17a3d612a942816e5c9e65dc380bec4067589a189d8c17b1cb6e46652d628238",
+   "bbox": [
+    -5.434554,
+    53.73236,
+    -3.688718,
+    54.6706
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/im.pmtiles"
+  },
+  {
+   "id": "sj",
+   "nome": "Svalbard e Jan Mayen",
+   "bandeira": "🇸🇯",
+   "continente": "europa",
+   "tamanho": 29945788,
+   "sha256": "8c60c6b795f1e3a0c40c0f3b1c0b50ab2cc1c814b5f5c5c21ee1a60374359e1e",
+   "bbox": [
+    -11.36801,
+    70.153576,
+    35.351329,
+    81.113113
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/sj.pmtiles"
+  },
+  {
+   "id": "pf",
+   "nome": "Polinésia Francesa",
+   "bandeira": "🇵🇫",
+   "continente": "oceania",
+   "tamanho": 17707674,
+   "sha256": "75541307ee9dd5bcd4f32b42e2a4bad0137c0fa5327bde6bab43ef7635da3768",
+   "bbox": [
+    -158.554731,
+    -31.541052,
+    -132.539106,
+    -4.915789
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/pf.pmtiles"
+  },
+  {
+   "id": "pn",
+   "nome": "Ilhas Pitcairn",
+   "bandeira": "🇵🇳",
+   "continente": "oceania",
+   "tamanho": 37230870,
+   "sha256": "88bb58476bf175cf6500c9b0bdd86941480853aa29b5efe2980cad82e13a0459",
+   "bbox": [
+    -133.066428,
+    -27.66403,
+    -118.344771,
+    -21.59613
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/pn.pmtiles"
+  },
+  {
+   "id": "tk",
+   "nome": "Tokelau",
+   "bandeira": "🇹🇰",
+   "continente": "oceania",
+   "tamanho": 308446,
+   "sha256": "22dd89373dff91d209970a1993c2b08f70dbc2a50496412529cc6f32fbd42223",
+   "bbox": [
+    -176.857932,
+    -11.081374,
+    -167.40969,
+    -6.664586
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/tk.pmtiles"
+  },
+  {
+   "id": "wf",
+   "nome": "Wallis e Futuna",
+   "bandeira": "🇼🇫",
+   "continente": "oceania",
+   "tamanho": 725813,
+   "sha256": "6145534689ffd434f98e3061cad453cb9d7618d1ba8c7749422a119fd7d3085f",
+   "bbox": [
+    -179.978049,
+    -16.256846,
+    -174.155295,
+    -9.05868
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/wf.pmtiles"
+  },
+  {
+   "id": "cx",
+   "nome": "Ilha Christmas",
+   "bandeira": "🇨🇽",
+   "continente": "oceania",
+   "tamanho": 218433,
+   "sha256": "bf2981d79f2bc9177f28b1d5feb6f6b981df7c909d0fcc4bf152288a836ce0c1",
+   "bbox": [
+    105.299312,
+    -10.82656,
+    105.994639,
+    -10.170997
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/cx.pmtiles"
+  },
+  {
+   "id": "cc",
+   "nome": "Ilhas Cocos",
+   "bandeira": "🇨🇨",
+   "continente": "oceania",
+   "tamanho": 260381,
+   "sha256": "4dbbeec8f51aec6a106e7605d0885b70ddea90f0ffb967a4594e6f8af23a9b1a",
+   "bbox": [
+    96.453453,
+    -12.552701,
+    97.248422,
+    -11.546807
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/cc.pmtiles"
+  },
+  {
+   "id": "gu",
+   "nome": "Guam e Ilhas Marianas do Norte",
+   "bandeira": "🇬🇺",
+   "continente": "oceania",
+   "tamanho": 3268012,
+   "sha256": "97d9700b7bfa1dd4e116cf0547c0aaef34804158aaa4e10b665b51c7e67db21a",
+   "bbox": [
+    144.55,
+    13.2,
+    146.1,
+    20.6
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/gu.pmtiles"
+  },
+  {
+   "id": "as",
+   "nome": "Samoa Americana",
+   "bandeira": "🇦🇸",
+   "continente": "oceania",
+   "tamanho": 1040391,
+   "sha256": "37abded0f46ebbe0a7ea373a1ee23ff57f119fb33cc2ca8c466672e0f44a4c6b",
+   "bbox": [
+    -171.2,
+    -14.6,
+    -168.1,
+    -11
+   ],
+   "versao": "2026-12-01",
+   "url": "https://github.com/ramosbiro/mapafull-mapas/releases/download/mapas-2026-12-01/as.pmtiles"
   }
  ]
 }
